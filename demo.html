@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title>Site Title</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<link rel="stylesheet" href="rss.css">
+    
+    <!-- In <head> (defer keeps it from blocking the page) -->
+    <script src="rss_fetch.js" data-endpoint="rss_request.php" defer></script>
+    
+	</head>
+	<body>
+  
+		<!-- Where the feed goes. data-rss is now a feed ID from rss_config.php, not a URL -->
+    <div class="main-feed-block rss-feed" data-rss="scm" aria-live="polite" aria-busy="true">Loading feed…</div>
+    <div class="main-feed-block rss-feed" data-rss="modcss" aria-live="polite" aria-busy="true">Loading feed…</div>
+
+    <noscript>
+      <a href="https://savingcountrymusic.com/feed/">Latest from SCM</a>
+    </noscript>
+    <noscript>
+      <a href="https://modern-css.com/feed/index.xml">Latest from Mod CSS</a>
+    </noscript>
+	</body>
+</html>
+

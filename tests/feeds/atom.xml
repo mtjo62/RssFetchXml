@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom">
+<title>An Atom Feed With A Rather Long Title That Keeps Going</title>
+<link href="http://127.0.0.1:8781/atom.xml" rel="self"/>
+<entry><title>Atom entry</title><link href="http://127.0.0.1:8781/a/1" rel="alternate"/></entry></feed>

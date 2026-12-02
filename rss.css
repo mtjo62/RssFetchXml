@@ -1,0 +1,58 @@
+/* Feed styling. Keep your existing grid rules for .main-feed-block / its parent;
+   nothing here changes the layout, only the look of the header, scroll box and links. */
+
+.main-feed-block {
+  --feed-fg: inherit;          /* set to #000 to match your current look */
+  --feed-bg: transparent;
+  --feed-border: currentColor;
+}
+
+/* For demo only */
+.rss-wrapper {
+  width: 250px;
+}
+
+.rss-header {
+  padding: .5rem;
+  font-weight: bold;
+  color: var(--feed-fg);
+}
+
+.rss-header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.rss-wrapper,
+.rss_div {
+  height: 10rem;               /* set the width to fit your layout */
+  padding: .5rem;
+  overflow-x: hidden;
+  overflow-y: auto;            /* scrollbar only when the list is longer than the box */
+  overscroll-behavior: contain;
+  border: 1px solid var(--feed-border);
+  border-radius: 1rem;
+  background: var(--feed-bg);
+  color: var(--feed-fg);
+}
+
+.rss-link {
+  padding-block: .25rem;
+}
+
+.rss-link a {
+  display: block;
+  color: inherit;
+  overflow-wrap: anywhere;     /* long titles wrap instead of being cut off */
+  text-decoration: none;
+}
+
+.rss-link a:hover,
+.rss-link a:focus-visible {
+  text-decoration: underline;
+}
+
+.rss-wrapper:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
