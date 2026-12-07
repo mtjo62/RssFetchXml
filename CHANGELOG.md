@@ -26,8 +26,6 @@ All notable changes to RssFetchXml. Dates are omitted; versions follow the heade
 
 ## [2.1.0] PHP class
 
-> **Status:** Like 2.0.0, this change was written without a PHP interpreter and has **not been run**. Test before deploying.
-
 ### Added
 
 - **Conditional requests.** The `ETag` and `Last-Modified` headers from each successful response are stored next to the cached feed. When the cache has expired, they are sent back as `If-None-Match` and `If-Modified-Since`. A feed that hasn't changed answers `304 Not Modified` with no body, which saves bandwidth for the feed host and counts less against rate limits.
@@ -53,8 +51,6 @@ All notable changes to RssFetchXml. Dates are omitted; versions follow the heade
 - Sites that send no `ETag` or `Last-Modified` simply get a normal full request each time the cache expires.
 
 ## [2.0.0] PHP class / [2.1] JavaScript
-
-> **Status:** The PHP in this release was written without access to a PHP interpreter and has **not been run**. Only the JavaScript was syntax-checked. Test before deploying.
 
 ### Breaking changes
 
